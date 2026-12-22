@@ -4,5 +4,12 @@
   "compatibility_date": "2026-05-15",
   "workers_dev": true,
   "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "single-page-application" },
-  "d1_databases": [ { "binding": "DB", "database_name": "chip-room-db", "migrations_dir": "migrations" } ]
+  "d1_databases": [
+  {
+    "binding": "DB",
+    "database_name": "chip-room-db",
+    "database_id": "40c93ae4-dcde-4cf8-b4fa-567ac3269352",
+    "migrations_dir": "migrations"
+  }
+]
 }
